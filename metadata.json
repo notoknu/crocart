@@ -1,0 +1,6 @@
+{
+  "name": "KartChain",
+  "description": "Multi-vendor commerce ecosystem integrating Cronos, Robinhood Chain, and Stable with verifiable escrow, fulfillment, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
